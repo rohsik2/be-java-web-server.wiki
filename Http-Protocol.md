@@ -32,6 +32,9 @@ Upgrade-Insecure-Requests: 1
 - OPTIONS : Allowed method를 가져오는 method. 해당 메소드를 통해 서버가 어떤 요청에 응답하는지 알 수 있다.
 - TRACE : Debugging 용으로 사용하는 method
 
+#### 멱등성 
+POST를 제외한 모든 method들은 여러번 요청해도 그 결과가 달라지지 않아야 한다. 이를 멱등성이라고 부른다.
+
 ### Requested Resource
 인터넷상에서 리소스를 표현하는 방법은 크게 3가지가 존재한다.
 
